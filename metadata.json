@@ -1,0 +1,7 @@
+{
+  "name": "Shahab AI Invoice & Editor",
+  "description": "A dual-purpose application: A professional invoice generator for Shahab Jamalzadeh Contracting and a Gemini-powered AI image editor for document enhancements.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
